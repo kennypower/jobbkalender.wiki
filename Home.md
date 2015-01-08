@@ -1,1 +1,1 @@
-Welcome to the jobbkalender wiki!
+Welcome to the jobbkalender
